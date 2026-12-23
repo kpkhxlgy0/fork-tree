@@ -1,0 +1,15 @@
+{
+  "id": "com.kpk.fork-tree",
+  "name": "Fork Tree",
+  "version": "0.1.0",
+  "githubRepo": "kpkhxlgy0/fork-tree",
+  "homepage": "https://github.com/kpkhxlgy0/fork-tree",
+  "iconUrl": "./icon.svg",
+  "description": "侧栏按原会话归组 Fork，悬停显示折叠按钮，支持多级缩进，保留原始标题。",
+  "author": "kpkhxlgy0",
+  "scope": "both",
+  "main": "index.js",
+  "minRuntime": "1.0.17",
+  "tags": ["ui", "sidebar", "fork"],
+  "permissions": ["ipc"]
+}

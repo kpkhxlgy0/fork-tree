@@ -1,0 +1,20 @@
+{
+  "name": "codex-fork-tree",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/kpkhxlgy0/fork-tree.git"
+  },
+  "engines": { "node": "^20.19.0 || ^22.13.0 || >=24.0.0" },
+  "type": "commonjs",
+  "scripts": {
+    "test": "node --test test/*.test.cjs",
+    "validate": "node scripts/codexpp.cjs validate-tweak",
+    "install:local": "node scripts/codexpp.cjs dev"
+  },
+  "devDependencies": {
+    "jsdom": "^29.1.1"
+  }
+}
